@@ -1,0 +1,35 @@
+{
+ "seeds": 10,
+ "stale_rate_flaky_L60": {
+  "P1": 1.0,
+  "P2": 0.2186,
+  "P3": 0.0178,
+  "P4": 0.0017,
+  "P4N": 0.0002,
+  "P5": 0.0017
+ },
+ "denial_rate_flaky_L60": {
+  "P1": 0.0091,
+  "P2": 0.0154,
+  "P3": 0.0098,
+  "P4": 0.1957,
+  "P4N": 0.1957,
+  "P5": 0.1957
+ },
+ "bound_violations_in_lease_sweep": 0,
+ "audit_detect_rate_receipt": 0.9494,
+ "audit_detect_rate_claim_only": 0.6103,
+ "audit_false_positives_claim_only_per_seed": 3.1,
+ "gas_per_1000_revocations": 41592700,
+ "gas_per_1000_release_logs": 40715500,
+ "evm_oracle_agreement_pct": 100.0,
+ "p4n": {
+  "stale_flaky_L60": 0.0002,
+  "denial_flaky_L60": 0.1957,
+  "bound_violations_p4n_sweep": 0,
+  "sepolia_revoke_total_median_s": 6.22,
+  "sepolia_revoke_total_p95_s": 7.13,
+  "sepolia_revoke_total_max_s": 7.44,
+  "sepolia_n_revokes": 30
+ }
+}

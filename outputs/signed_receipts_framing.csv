@@ -1,0 +1,4 @@
+check,unsigned count,out of,signed count,note
+self-signed receipts that verify (sample),4000,4000,,
+framing by injected receipts: honest EP blamed,2000,2000,0,unsigned vs signed
+framing by altered receipts: honest EP blamed,1970,2000,0,unsigned vs signed

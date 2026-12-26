@@ -1,0 +1,8 @@
+attempt,result
+"valid receipt, relayed by a third party",accepted
+replay of a used nonce,rejected
+receipt block altered after signing,rejected
+claimed version altered after signing,rejected
+signed by a key that is not the EP,rejected
+EP address swapped to an honest EP,rejected
+release block older than the freshness window,rejected
